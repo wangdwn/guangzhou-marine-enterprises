@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-16",
-  "batch": 4,
-  "scanned": 11,
-  "new_count": 15,
-  "total_activity": 5000,
+  "date": "2026-11-30",
+  "batch": "fast-23",
+  "scanned": 23,
+  "new_count": 45,
+  "total_activity": 1933,
   "first_enterprise": "广船国际有限公司",
-  "last_enterprise": "广州市海洋局",
-  "note": "360搜索被反爬拦截，改用Exa/网络搜索采集高信号事件（覆盖船舶/航运/港口/风电/通信/生物/深海装备/邮轮/宏观）"
+  "last_enterprise": "广东省建筑工程机械施工有限公司",
+  "note": "周度定向23家头部企业采集，360搜索，订单交付/产能投资/政策资质三类"
 }
